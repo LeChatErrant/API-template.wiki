@@ -2,7 +2,7 @@
 
 How to
 - [[Create new resource]]
-- [[Migrate databse]]
+- [[Migrate database]]
 - [[Validate body]]
 - [[Reply with error status code]]
 - [[Write tests]]
