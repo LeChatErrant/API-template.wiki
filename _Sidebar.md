@@ -1,6 +1,6 @@
 [**Home**](Home)
 
-[About the templated project](The templated project)
+* [[The templated project]]
 
 How to
 - [[Create new resource]]
