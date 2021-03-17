@@ -11,10 +11,10 @@ Passionated by the design of backend software and distributed systems, I'm aimin
 ## What
 
 The "templated" project is divided into 4 parts :
- - [API-template](https://github.com/LeChatErrant/API-template) : backend of the application
- - back-office-template (coming soon) : frontend to administrate the API
- - [devops-template](https://github.com/LeChatErrant/API-template) : K8S infrastructure to manage the back-office and the API
- - cli (wip) : To assists in multiple ways during development
+ - [API-template](https://github.com/LeChatErrant/API-template)
+ - back-office-template (coming soon)
+ - [devops-template](https://github.com/LeChatErrant/API-template)
+ - cli (wip)
 
 ## Why
 
