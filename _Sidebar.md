@@ -1,5 +1,7 @@
 [**Home**](Home)
 
+[About the templated project](The templated project)
+
 How to
 - [[Create new resource]]
 - [[Migrate database]]
