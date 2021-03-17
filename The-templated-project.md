@@ -31,7 +31,7 @@ Those **decisions** are often poorly made and lead to multiple refacto, since
  - Most of the decisions taken become invalid are the project grows
  - Team changes
 
-That's why I archived every mistakes I learned from and every choices made in this project. It ensures :
+That's why I archived every **mistakes I learned from** and every **choices made** in this project. It ensures :
  - All have already taken care of, from the database migrations to the monitoring of your scaled architecture
  - Don't loose time writing all nasty configurations
  - Best tooling and technologies has already been chosen
