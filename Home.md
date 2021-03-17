@@ -34,7 +34,7 @@ Those **decisions** are often poorly made and lead to multiple refacto, since
 That's why I archived every mistakes I learned from and every choices made in this project. It ensures :
  - All have already taken care of, from the database migrations to the monitoring of your scaled architecture
  - Don't loose time writing all nasty configurations
- - Best tooling and technologies has already been choosed
+ - Best tooling and technologies has already been chosen
  - Untrackable bugs has already been tracked
  - Benefit from the experience already gained on huge production project
  
