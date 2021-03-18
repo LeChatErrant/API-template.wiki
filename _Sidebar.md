@@ -2,10 +2,10 @@
 
 * [[About the templated project]]
 
-Launch
+Deployment
 - [[Development]]
 - [[Production]]
-- [[Scale]]
+- [[Scaling]]
 
 How to
 - [[Validate a request]]
