@@ -9,3 +9,4 @@ How to
 - [[Reply with error status code]]
 - [[Write tests]]
 - [[Use environment variables]]
+- [[Create a release]]
