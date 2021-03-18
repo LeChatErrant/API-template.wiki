@@ -1,12 +1,43 @@
 [**Home**](Home)
 
-* [[The templated project]]
+* [[About the templated project]]
+
+Launch
+- [[Development]]
+- [[Production]]
+- [[Scale]]
 
 How to
+- [[Validate a request]]
 - [[Create new resource]]
 - [[Migrate database]]
-- [[Validate body]]
 - [[Reply with error status code]]
 - [[Write tests]]
 - [[Use environment variables]]
-- [[Create a release]]
+- [[Protect routes]]
+
+***
+
+About
+- [[Linter]]
+- [[Logging]]
+- [[Handlers]]
+
+Database
+- [[Schema]]
+- [[ORM]
+- [[Migrations]]
+- [[Studio]]
+
+Configuration
+- [[Environment]]
+- [[Typescript]]
+- [[Eslint]]
+- [[Jest]]
+
+CI & bots
+- [[Releases]]
+- [[Build]]
+- [[Automated dependencies updates]]
+- [[Continuous integration]]
+- [[Table of contents]]
