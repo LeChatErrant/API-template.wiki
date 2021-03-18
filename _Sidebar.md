@@ -29,15 +29,15 @@ Database
 - [[Migrations]]
 - [[Studio]]
 
-Configuration
-- [[Environment]]
-- [[Typescript]]
-- [[Eslint]]
-- [[Jest]]
-
 CI & bots
 - [[Releases]]
 - [[Build]]
 - [[Automated dependencies updates]]
 - [[Continuous integration]]
 - [[Table of contents]]
+
+Configuration
+- [[Environment]]
+- [[Typescript]]
+- [[Eslint]]
+- [[Jest]]
