@@ -1,6 +1,6 @@
 # Deployment
 
-[[/.github/workflows/deployment.gif|deployment]]
+[[/.github/workflows/deployment.gif]]
 
 ## Configuration
 
