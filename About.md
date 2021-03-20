@@ -4,4 +4,4 @@
 
 ## Logging
 
-##
+## Handlers
