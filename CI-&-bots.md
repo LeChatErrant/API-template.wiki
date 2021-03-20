@@ -39,3 +39,7 @@ It means
 
 
 ## Table of contents
+
+I hate updating **Table of Contents** (TOC) section of a README.md after editing it
+
+That's why a bot is checking if any updates are needed and commit if necessary :robot: :heart: 
