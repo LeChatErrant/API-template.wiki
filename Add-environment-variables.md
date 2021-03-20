@@ -1,6 +1,6 @@
 # Add environment variables
 
-:warning: If you haven't read the **[Getting started - Configuration](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Configuration)** section, you should start with it
+> :warning: If you haven't read the **[Getting started - Configuration](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Configuration)** section, you should start with it
 
 Environment variables are made available into the app through the **[appConfig](https://github.com/LeChatErrant/API-template/blob/master/src/appConfig.ts)** file.
 
