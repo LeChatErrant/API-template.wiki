@@ -1,4 +1,4 @@
-## Continuous integration
+# Continuous integration
 
 Every modification in the codebase is controlled with **continuous integration** (CI).
 
@@ -11,7 +11,7 @@ A pull request needs a **full green CI** and at least one other developer to **a
 
 ![Pipeline](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/pipeline.png)
 
-## Build docker image
+# Build docker image
 
 With each merge on **master**, a **docker image** is built and pushed to **[ghcr.io - the github docker registry](https://github.com/features/packages)**
 
@@ -20,12 +20,12 @@ You can easily use it with `docker pull ghcr.io/lechaterrant/api-template:latest
 ![Docker package](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/build.png)
 
 
-## Releases
+# Releases
 
 
 
 
-## Automated dependencies updates
+# Automated dependencies updates
 
 All dependencies are maintained **up-to-date** automatically by **[dependabot](https://dependabot.com/)**, with the continuous integration ensuring no breaking update will be merged
 
@@ -46,7 +46,7 @@ It means
 > Would you believe it if a **fourth bot** congrats the others for their hard work once the PR is closed ...?
 
 
-## Table of contents
+# Table of contents
 
 I hate updating **Table of Contents** (TOC) section of a README.md after editing it
 
