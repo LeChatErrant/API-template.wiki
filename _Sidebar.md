@@ -17,10 +17,10 @@ How to
 
 ***
 
-About
-- [[Linter]]
-- [[Logging]]
-- [[Handlers]]
+[[About]]
+- [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
+- [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
+- [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
 
 Database
 - [[Schema]]
