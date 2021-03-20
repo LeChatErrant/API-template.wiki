@@ -24,21 +24,15 @@ The model is the unique **source of truth**, from which you define the **shape**
   <img src="https://github.com/LeChatErrant/API-template/blob/master/.github/assets/schema.png">
 </p>
 
-
-
-:warning: Prisma is a generated ORM.
-
 Each time you modify the **[schema.prisma](https://github.com/LeChatErrant/API-template/blob/master/prisma/schema.prisma)**, you need to **regenerate** your ORM (to have up-to-date methods and types)
 
 It can be achieved through `npm run generate`
 
-> Notice that launching the dev mode will watch for any changed to reload the ORM automatically
->
-> You **won't need** to execute `npm run generate` manually, even in production mode, but it's still good to know
+> :information_source: Launching the dev mode will watch for any changes to reload the ORM automatically
 
 # Migrations
 
-Changing your database model **is not changing what's in your database**. That's why you need **migrations**: migrations describe those changes in your database.
+:warning: Changing your database model **is not changing what's in your database**. That's why you need **migrations**: migrations describe those changes in your database.
 
 Generate it with `npm run db:migrate` once you're satisfied with your new model
 > It will be generated in **[prisma/migration](https://github.com/LeChatErrant/API-template/blob/master/prisma/migrations)**
@@ -48,7 +42,7 @@ Don't forget: migrations are part of your code and need to be **pushed** with it
 `db:migrate` automatically apply migrations on your current database. In fact, this command shall only be used when working locally, to create new migrations
 
 Once migrations are generated and pushed to your codebase, you can apply it on you production database with `npm run db:up`
-> Be careful! It is a potentially **destructive** operation (eg: removing user table)
+> :warning: Be careful ! It is a potentially **destructive** operation (eg: removing user table)
 >
 > *Triple* check before destroying your production database
 
