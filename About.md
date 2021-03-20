@@ -28,6 +28,9 @@ Additionally, all requests are automatically logged too, thanks to **[morgan](ht
 
 ![Logs](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/logger.png)
 
+# Code documentation
+
+> Coming soon
 
 # Handlers
 
