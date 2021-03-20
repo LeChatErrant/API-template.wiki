@@ -16,6 +16,8 @@ The error everybody made the first time is believing that your database is synce
 
 Migrations translates what's in your code into SQL used to format the database
 
+![Migration](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/migration.gif)
+
 ## Basic Prisma workflow
 
 This is what developing with Prisma should looks like
