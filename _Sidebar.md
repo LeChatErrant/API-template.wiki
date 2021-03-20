@@ -20,11 +20,6 @@
 
 [:wrench: Testing policy](Testing-policy)
 
-[:open_file_folder: About](About)
-- [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
-- [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
-- [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
-
 [:floppy_disk: Database](Database)
 - [ORM](https://github.com/LeChatErrant/API-template/wiki/Database#ORM)
 - [Schema](https://github.com/LeChatErrant/API-template/wiki/Database#Schema)
@@ -37,4 +32,9 @@
 - [[Releases]]
 - [[Automated dependencies updates]]
 - [[Table of contents]]
+
+[:open_file_folder: About](About)
+- [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
+- [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
+- [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
 
