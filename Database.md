@@ -64,3 +64,9 @@ I recommand reading more on Prisma Migration tool here : [Prisma Migrate](https:
 
 
 ## Studio
+
+The **studio** is a nice web interface allowing to visualize and edit your database in real time
+
+Simply launch an instance with `npm run db:studio`
+
+![Prisma studio](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/studio.png)
