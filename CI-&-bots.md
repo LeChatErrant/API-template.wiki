@@ -2,7 +2,10 @@
 
 Every modification in the codebase is controlled with **continuous integration** (CI).
 
-Linter, unit tests and integration tests are executed automatically at each commit to ensure **code quality** and avoid **regressions**
+The followings are executed automatically at each commit to ensure **code quality** and avoid **regressions**
+ - Linter
+ - Unit tests
+ - Integration tests
 
 A pull request needs a **full green CI** and at least one other developer to **approve** those changes before being merged
 
