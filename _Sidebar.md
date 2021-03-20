@@ -31,7 +31,7 @@ How to
 - [Migrations](https://github.com/LeChatErrant/API-template/wiki/Database#Migrations)
 - [Studio](https://github.com/LeChatErrant/API-template/wiki/Database#Studio)
 
-[[CI & bots]]
+[CI & bots](CI-&-bots)
 - [[Releases]]
 - [[Build]]
 - [[Automated dependencies updates]]
