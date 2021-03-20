@@ -39,14 +39,10 @@ Generate it with `npm run db:migrate` once you're satisfied with your new model
 
 Don't forget: migrations are part of your code and need to be **pushed** with it
 
-`db:migrate` automatically apply migrations on your current database. In fact, this command shall only be used when working locally, to create new migrations
-
 Once migrations are generated and pushed to your codebase, you can apply it on you production database with `npm run db:up`
 > :warning: Be careful ! It is a potentially **destructive** operation (eg: removing user table)
 >
 > *Triple* check before destroying your production database
-
-Migrations are automatically applied on your database when launching the dev mode or docker-compose thanks to npm scripts, so once again it's not a command you need to type all days :wink:
 
 I recommand reading more on Prisma Migration tool here : **[Prisma Migrate](https://www.prisma.io/docs/concepts/components/prisma-migrate)**
 
