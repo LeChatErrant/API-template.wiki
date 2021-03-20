@@ -49,3 +49,15 @@ router.post('/signin', handler(async (req, res) => {
   /*  Errors can safely be thrown */
 }));
 ```
+
+# The 'me' logic
+
+All API routes are under the *meMiddleware*
+
+It enables using **me** as *userId* in route parameters to refer to the user currently logged in
+
+```javascript
+router.get('users/:userId');
+
+// GET /users/me
+```
