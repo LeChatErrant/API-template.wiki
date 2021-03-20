@@ -2,19 +2,17 @@
 
 Application is configured through **environment variables**
 
-Pre-configured environment variables are available in the [.envrc](/.envrc) file. Use it to configure your application during development
+Pre-configured environment variables are available in the **[.envrc](/.envrc)** file. Use it to configure your application during development
 
-.envrc files are automatically loaded by [direnv](https://direnv.net/). I strongly recommand installing it, **along with its shell hook**, to have an isolated development environment
+.envrc files are automatically loaded by **[direnv](https://direnv.net/)**. I strongly recommand installing it, **along with its shell hook**, to have an isolated development environment
 
 If, for any reason, you don't want to / you can't use direnv, simply `source .envrc` to load environment variables into your shell
-
-> Even environment variables are typed and validated thanks to [env-var](https://www.npmjs.com/package/env-var)
 
 ## Development
 
 To launch the project in **development** mode
 
-1. Make sure the [.envrc](/.envrc) is loaded
+1. Make sure the **[.envrc](/.envrc)** is loaded
 2. If no database is running, simply launch one locally with `npm run dev:db`
 3. Run `npm run dev`
 
@@ -34,6 +32,6 @@ Environment variables are forwarded in containers, so don't forget to change sen
 
 ## Scaling
 
-If you need to scale this API, have a look at [devops-template](https://github.com/LeChatErrant/devops-template) **(work still in progress)**
+If you need to scale this API, have a look at **[devops-template](https://github.com/LeChatErrant/devops-template)** **(work still in progress)**
 
 It provides a full Kubernetes infrastructure for the API-template, along with monitoring, SSL, alerting, and a lot more
