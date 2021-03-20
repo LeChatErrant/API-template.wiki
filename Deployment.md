@@ -1,10 +1,16 @@
 # Deployment
 
-![Deployment example](https://github.com/LeChatErrant/API-template/.github/assets/deployment.gif)
+The API can be launched into
+ - **development** mode, to hot reload while coding
+ - **production** mode, with the whole containerized stack
+
+| ![Deployment example](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/deployment.gif) |
+|---|
+| Development mode | 
 
 ## Configuration
 
-Application is configured through *environment variables*
+Application is configured through **environment variables**
 
 Pre-configured environment variables are available in the [.envrc](/.envrc) file. Use it to configure your application during development
 
@@ -18,7 +24,7 @@ If, for any reason, you don't want to / you can't use direnv, simply `source .en
 
 To launch the project in **development** mode
 
-1. Make sure the [.envrc](/.envrc) is loaded (have a look [here](https://github.com/LeChatErrant/API-template/wiki/Configuration))
+1. Make sure the [.envrc](/.envrc) is loaded
 2. If no database is running, simply launch one locally with `npm run dev:db`
 3. Run `npm run dev`
 
@@ -26,10 +32,10 @@ The development mode will continuously watch your files to **reload** the API as
 
 ## Production
 
-The whole containerized stack can be launched with *docker-compose*
+The whole containerized stack can be launched with **docker-compose**
 
-Run `docker-compose up --build` to launch redis, the database and the API connected altogether, or specify which service you desire
+Run `docker-compose up --build` to launch **redis**, the **database** and the **API** connected altogether, or specify which service you desire
 
-Environment variables are forwarded in containers, so don't forget to change root credentials, db url, and to set MODE at dev or prod
+Environment variables are forwarded in containers, so don't forget to change sensitive informations such as root credentials
 
-> Notice that your database is made persistent through a docker volume
+> Database is made persistent through a docker volume
