@@ -28,24 +28,6 @@ Lastly, it aims to save developers a lot of time since all **nasty configuration
 > This project is fully integrated with [devops-template](https://github.com/LeChatErrant/devops-template) **(work still in progress)**, which provide a full infrastructure on Kubernetes along with its tooling
 
 Don't hesitate to share your improvements or to give me feedback on Discord at LeChatErrant#6074 :wink:
-
-# Table of contents
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-<details>
-<summary>Table of Contents</summary>
-
-- [Getting started](#getting-started)
-- [How to reuse this template](#how-to-reuse-this-template)
-- [Guide](#guide)
-- [Work in progress](#work-in-progress)
-- [How to contribute](#how-to-contribute)
-  - [Contributors](#contributors)
-
-</details>
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Getting started
 
 1. Make sure the [.envrc](/.envrc) is loaded (have a look [here](wip))
