@@ -1,6 +1,6 @@
 [**:house: Home**](Home) 
 
-[[:rocket: Getting started]]
+[:rocket: Getting started](Getting started)
 - [Configuration](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Configuration)
 - [Development](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Development)
 - [Production](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Production)
@@ -18,9 +18,9 @@
 
 ***
 
-[[:wrench: Testing policy]]
+[:wrench: Testing policy](Testing policy)
 
-[[:open_file_folder: About]]
+[:open_file_folder: About](About)
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
 - [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
 - [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
