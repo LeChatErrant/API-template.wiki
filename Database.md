@@ -18,7 +18,7 @@ It's simple : you code **faster**, and if you're doing something wrong, the type
 
 With Prisma, schema is written in PSL (Prisma Schema Language). It makes you model pretty straightforward
 
-The model is the unique source of truth, from which you define the shape of the data, create migrations and generate the whole data access layer
+The model is the unique **source of truth**, from which you define the **shape** of the data, create migrations and generate the whole data access layer
 
 <p align="center">
   <img src="https://github.com/LeChatErrant/API-template/blob/master/.github/assets/schema.png">
