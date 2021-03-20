@@ -69,4 +69,4 @@ The **studio** is a nice web interface allowing to visualize and edit your datab
 
 Simply launch an instance with `npm run db:studio`
 
-![Prisma studio](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/studio.png)
+![Prisma studio](https://d33wubrfki0l68.cloudfront.net/6c7061054a1005d0cdfebd5dd8e353b56091beb9/65ecb/blog/posts/2020-11-studio.png)
