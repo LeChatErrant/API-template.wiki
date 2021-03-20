@@ -3,10 +3,10 @@
 * [[About the templated project]]
 
 [[Deployment]]
-- [[Configuration]]
+- [Configuration](https://github.com/LeChatErrant/API-template/wiki/Deployment#Configuration)
 - [Development](https://github.com/LeChatErrant/API-template/wiki/Deployment#Development)
-- [[Production]]
-- [[Scaling]]
+- [Production](https://github.com/LeChatErrant/API-template/wiki/Deployment#Production)
+- [Scaling](https://github.com/LeChatErrant/API-template/wiki/Deployment#Scaling)
 
 How to
 - [[Validate a request]]
