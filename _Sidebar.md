@@ -3,6 +3,7 @@
 * [[About the templated project]]
 
 Deployment
+- [[Configuration]]
 - [[Development]]
 - [[Production]]
 - [[Scaling]]
