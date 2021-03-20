@@ -42,6 +42,6 @@ Environment variables are forwarded in containers, so don't forget to change sen
 
 ## Scaling
 
-If you are need to scale the API, have a look at [devops-template](https://github.com/LeChatErrant/devops-template) **(work still in progress)**
+If you need to scale this API, have a look at [devops-template](https://github.com/LeChatErrant/devops-template) **(work still in progress)**
 
 It provides a full Kubernetes infrastructure for the API-template, along with monitoring, SSL, alerting, and a lot more
