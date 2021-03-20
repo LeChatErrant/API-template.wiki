@@ -1,7 +1,5 @@
 [**Home**](Home)
 
-* [[About the templated project]]
-
 [[Deployment]]
 - [Configuration](https://github.com/LeChatErrant/API-template/wiki/Deployment#Configuration)
 - [Development](https://github.com/LeChatErrant/API-template/wiki/Deployment#Development)
