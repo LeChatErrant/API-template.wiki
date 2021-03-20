@@ -4,7 +4,7 @@
 
 [[Deployment]]
 - [[Configuration]]
-- [Development](https://github.com/LeChatErrant/API-template/wiki#Development)
+- [Development](https://github.com/LeChatErrant/API-template/wiki/Deployment#Development)
 - [[Production]]
 - [[Scaling]]
 
