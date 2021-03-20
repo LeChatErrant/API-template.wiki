@@ -22,11 +22,11 @@ How to
 - [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
 - [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
 
-Database
-- [[Schema]]
-- [[ORM]]
-- [[Migrations]]
-- [[Studio]]
+[[Database]]
+- [Schema]](https://github.com/LeChatErrant/API-template/wiki/Database#Schema)
+- [ORM(https://github.com/LeChatErrant/API-template/wiki/Database#ORM)
+- [Migrations](https://github.com/LeChatErrant/API-template/wiki/Database#Migrations)
+- [Studio](https://github.com/LeChatErrant/API-template/wiki/Database#Studio)
 
 CI & bots
 - [[Releases]]
