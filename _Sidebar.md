@@ -2,7 +2,7 @@
 
 * [[About the templated project]]
 
-Deployment
+[[Deployment]]
 - [[Configuration]]
 - [[Development]]
 - [[Production]]
