@@ -18,14 +18,10 @@ router.get(
 
 # Ownership
 
-The Ownership middleware scopes an API resource to a specific user
+The *ownershipMiddleware* scopes an API resource to a specific user
 Basically, it ensures **nobody** except the user owning the resource can access it, unless admin
 
-In summary, it does 3 things :
- - It checks if the user is logged in
- - It checks if the user has the right to access the requested resources
-   - If the user has the role `USER`, he cannot access resources from other users
-   - If the user has the role `ADMIN`, he can access resources from every users
+> Since it needs it, it checks if the user is logged in too
 
 ```javascript
 import ownershipMiddleware from '../../middlewares/ownershipMiddleware';
