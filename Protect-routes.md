@@ -19,7 +19,8 @@ router.get(
 # Ownership
 
 The *ownershipMiddleware* scopes an API resource to a specific user
-Basically, it ensures **nobody** except the user owning the resource can access it, unless admin
+
+It ensures **nobody** except the user owning the resource can access it, unless admin
 
 > Since it needs it, it checks if the user is logged in too
 
