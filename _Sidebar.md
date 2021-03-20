@@ -1,12 +1,12 @@
-[**Home**](Home) :house: 
+[**:house: Home**](Home) 
 
-[[Getting started :rocket:]]
+[[:rocket: Getting started]]
 - [Configuration](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Configuration)
 - [Development](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Development)
 - [Production](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Production)
 - [Scaling](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Scaling)
 
-How to :question:
+:question: How to 
 - [[Migrate database]]
 - [[Validate a request]]
 - [[Create new resource]]
@@ -18,20 +18,20 @@ How to :question:
 
 ***
 
-[[Testing policy :wrench:]]
+[[:wrench: Testing policy]]
 
-[[About :open_file_folder:]]
+[[:open_file_folder: About]]
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
 - [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
 - [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
 
-[Database :floppy_disk:](Database)
+[:floppy_disk: Database](Database)
 - [ORM](https://github.com/LeChatErrant/API-template/wiki/Database#ORM)
 - [Schema](https://github.com/LeChatErrant/API-template/wiki/Database#Schema)
 - [Migrations](https://github.com/LeChatErrant/API-template/wiki/Database#Migrations)
 - [Studio](https://github.com/LeChatErrant/API-template/wiki/Database#Studio)
 
-[CI & bots :robot:](CI-&-bots)
+[:robot: CI & bots](CI-&-bots)
 - [[Continuous integration]]
 - [[Build]]
 - [[Releases]]
