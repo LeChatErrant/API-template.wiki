@@ -52,7 +52,7 @@ router.post('/signin', handler(async (req, res) => {
 
 # The 'me' logic
 
-All API routes are under the *meMiddleware*
+All API routes are under the **[meMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/meMiddleware.ts)**
 
 It enables using **me** as *userId* in route parameters to refer to the user currently logged in
 
