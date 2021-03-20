@@ -1,9 +1,3 @@
-# Deployment
-
-The API can be launched into
- - **development** mode, to hot reload while coding
- - **production** mode, with the whole containerized stack
-
 ## Configuration
 
 Application is configured through **environment variables**
