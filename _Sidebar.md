@@ -1,10 +1,10 @@
 [**Home**](Home)
 
-[[Deployment]]
-- [Configuration](https://github.com/LeChatErrant/API-template/wiki/Deployment#Configuration)
-- [Development](https://github.com/LeChatErrant/API-template/wiki/Deployment#Development)
-- [Production](https://github.com/LeChatErrant/API-template/wiki/Deployment#Production)
-- [Scaling](https://github.com/LeChatErrant/API-template/wiki/Deployment#Scaling)
+[[Getting started]]
+- [Configuration](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Configuration)
+- [Development](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Development)
+- [Production](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Production)
+- [Scaling](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Scaling)
 
 How to
 - [[Validate a request]]
