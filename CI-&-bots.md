@@ -1,8 +1,20 @@
+## Continuous integration
+
+Every modification in the codebase is controlled with **continuous integration** (CI).
+
+Linter, unit tests and integration tests are executed automatically at each commit to ensure **code quality** and avoid **regressions**
+
+A pull request needs a **full green CI** and at least one other developer to **approve** those changes before being merged
+
+![Pipeline](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/pipeline.png)
+
+## Build
+
+
+
 ## Releases
 
 
-
-## Build
 
 
 ## Automated dependencies updates
@@ -24,17 +36,6 @@ It means
 > If not, a **third bot** merge it
 >
 > Would you believe it if a **fourth bot** congrats the others for their hard work once the PR is closed ...?
-
-
-## Continuous integration
-
-Every modification in the codebase is controlled with **continuous integration** (CI).
-
-Linter, unit tests and integration tests are executed automatically at each commit to ensure **code quality** and avoid **regressions**
-
-A pull request needs a **full green CI** and at least one other developer to **approve** those changes before being merged
-
-![Pipeline](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/pipeline.png)
 
 
 ## Table of contents
