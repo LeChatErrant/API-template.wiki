@@ -2,7 +2,7 @@
 
 The database used is **[postgreSQL](https://www.postgresql.org/)**. It's stable, maintained, and will fit most general usecases.
 
-## ORM
+# ORM
 
 An ORM (Object Relational Mapping) is used to **abstract** communication with the database, to convert the relational representation into data structures understood in code and to avoid several security issues
 
@@ -14,7 +14,7 @@ It's simple : you code **faster**, and if you're doing something wrong, the type
   <img src="https://github.com/LeChatErrant/API-template/blob/master/.github/assets/orm.png">
 </p>
 
-## Schema
+# Schema
 
 With Prisma, **[schema](https://github.com/LeChatErrant/API-template/blob/master/prisma/schema.prisma)** is written in PSL (Prisma Schema Language). It makes you model pretty straightforward
 
@@ -36,7 +36,7 @@ It can be achieved through `npm run generate`
 >
 > You **won't need** to execute `npm run generate` manually, even in production mode, but it's still good to know
 
-## Migrations
+# Migrations
 
 Changing your database model **is not changing what's in your database**. That's why you need **migrations**: migrations describe those changes in your database.
 
@@ -61,7 +61,7 @@ I recommand reading more on Prisma Migration tool here : **[Prisma Migrate](http
 | *Migration workflow from [prisma documentation](https://www.prisma.io/docs/reference/tools-and-interfaces/prisma-migrate)* |
 
 
-## Studio
+# Studio
 
 The **studio** is a nice web interface allowing to visualize and edit your database in real time
 
