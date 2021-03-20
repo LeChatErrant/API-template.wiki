@@ -13,7 +13,7 @@
 - [[Migrate database]]
 - [[Reply with error status code]]
 - [[Write tests]]
-- [[Use environment variables]]
+- [[Add environment variables]]
 - [[Protect routes]]
 
 ***
