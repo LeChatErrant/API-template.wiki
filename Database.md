@@ -16,7 +16,7 @@ It's simple : you code **faster**, and if you're doing something wrong, the type
 
 ## Schema
 
-With Prisma, schema is written in PSL (Prisma Schema Language). It makes you model pretty straightforward
+With Prisma, **[schema](https://github.com/LeChatErrant/API-template/blob/master/prisma/schema.prisma)** is written in PSL (Prisma Schema Language). It makes you model pretty straightforward
 
 The model is the unique **source of truth**, from which you define the **shape** of the data, create migrations and generate the whole data access layer
 
