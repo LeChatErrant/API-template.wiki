@@ -12,7 +12,9 @@ It guaranties **type-safety** directly from your database model, drastically inc
 
 It's simple : you code **faster**, and if you're doing something wrong, the typescript compiler will **scream** on you at build time
 
-![Prisma](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/orm.png)
+<p align="center">
+  <img src="https://github.com/LeChatErrant/API-template/blob/master/.github/assets/orm.png">
+</p>
 
 ## Schema
 
