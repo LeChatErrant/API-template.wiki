@@ -19,10 +19,11 @@ You can easily use it with `docker pull ghcr.io/lechaterrant/api-template:latest
 
 ![Docker package](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/build.png)
 
-
 # Releases
 
+Releases can be published using the github action **[Create a new release](https://github.com/LeChatErrant/API-template/actions/workflows/release.yml)**
 
+![Release](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/release.gif)
 
 
 # Automated dependencies updates
