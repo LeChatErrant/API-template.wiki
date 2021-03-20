@@ -1,6 +1,4 @@
-# About
-
-## Linter
+# Linter
 
 Code styling is handled by **[eslint](https://eslint.org/)**
 
@@ -10,7 +8,7 @@ Use `npm run lint` to check coding style and automatically fix errors
 
 ![Linter](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/linter.gif)
 
-## Logging
+# Logging
 
 The application comes with a custom logger made with **[winston](https://www.npmjs.com/package/winston)**.
 
@@ -31,7 +29,7 @@ Additionally, all requests are automatically logged too, thanks to **[morgan](ht
 ![Logs](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/logger.png)
 
 
-## Handlers
+# Handlers
 
 **Express doesn't handle errors thrown in an async context**.
 
