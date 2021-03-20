@@ -1,5 +1,7 @@
 # Deployment
 
+[[/.github/workflows/deployment.gif|deployment]]
+
 ## Configuration
 
 Application is configured through *environment variables*
