@@ -1,6 +1,6 @@
 # Deployment
 
-[[/.github/assets/deployment.gif]]
+[[https://github.com/LeChatErrant/API-template/.github/assets/deployment.gif]]
 
 ## Configuration
 
