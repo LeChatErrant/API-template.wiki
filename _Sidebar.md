@@ -17,6 +17,8 @@ How to
 
 ***
 
+[[Testing policy]]
+
 [[About]]
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
 - [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
