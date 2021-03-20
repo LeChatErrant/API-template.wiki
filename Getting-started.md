@@ -1,4 +1,4 @@
-## Configuration
+# Configuration
 
 Application is configured through **environment variables**
 
@@ -8,7 +8,7 @@ Pre-configured environment variables are available in the **[.envrc](https://git
 
 If, for any reason, you don't want to / you can't use direnv, simply `source .envrc` to load environment variables into your shell
 
-## Development
+# Development
 
 To launch the project in **development** mode
 
@@ -20,7 +20,7 @@ The development mode will continuously watch your files to **reload** the API as
 
 ![Deployment example](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/deployment.gif)
 
-## Production
+# Production
 
 The whole containerized stack can be launched with **docker-compose**
 
@@ -30,7 +30,7 @@ Environment variables are forwarded in containers, so don't forget to change sen
 
 > Database is made persistent through a docker volume
 
-## Scaling
+# Scaling
 
 If you need to scale this API, have a look at **[devops-template](https://github.com/LeChatErrant/devops-template)** **(work still in progress)**
 
