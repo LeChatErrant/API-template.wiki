@@ -18,7 +18,7 @@
 
 ***
 
-[:wrench: Testing policy](Testing policy)
+[:wrench: Testing policy](Testing-policy)
 
 [:open_file_folder: About](About)
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
