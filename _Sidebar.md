@@ -7,6 +7,7 @@
 - [Scaling](https://github.com/LeChatErrant/API-template/wiki/Getting-started#Scaling)
 
 How to
+- [[Migrate database]]
 - [[Validate a request]]
 - [[Create new resource]]
 - [[Migrate database]]
