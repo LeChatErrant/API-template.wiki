@@ -23,7 +23,9 @@ You can easily use it with `docker pull ghcr.io/lechaterrant/api-template:latest
 
 Releases can be published using the github action **[Create a new release](https://github.com/LeChatErrant/API-template/actions/workflows/release.yml)**
 
-![Release](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/release.gif)
+Changelog will be **automatically generated** from github PRs and issuers
+
+![Release](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/create-release.gif)
 
 
 # Automated dependencies updates
