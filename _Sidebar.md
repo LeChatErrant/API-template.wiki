@@ -27,11 +27,11 @@
 - [Studio](https://github.com/LeChatErrant/API-template/wiki/Database#Studio)
 
 [:robot: CI & bots](CI-&-bots)
-- [[Continuous integration]]
-- [[Build]]
-- [[Releases]]
-- [[Automated dependencies updates]]
-- [[Table of contents]]
+- [Continuous integration](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Continuous-integration)
+- [Build](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Build)
+- [Releases](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Releases)
+- [Automated dependencies updates](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Automated-dependencies-update)
+- [Table of contents](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Table-of-contents)
 
 [:open_file_folder: About](About)
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
