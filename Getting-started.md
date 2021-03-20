@@ -2,7 +2,7 @@
 
 Application is configured through **environment variables**
 
-Pre-configured environment variables are available in the **[.envrc](/.envrc)** file. Use it to configure your application during development
+Pre-configured environment variables are available in the **[.envrc](https://github.com/LeChatErrant/API-template/blob/master/.envrc)** file. Use it to configure your application during development
 
 .envrc files are automatically loaded by **[direnv](https://direnv.net/)**. I strongly recommand installing it, **along with its shell hook**, to have an isolated development environment
 
@@ -12,7 +12,7 @@ If, for any reason, you don't want to / you can't use direnv, simply `source .en
 
 To launch the project in **development** mode
 
-1. Make sure the **[.envrc](/.envrc)** is loaded
+1. Make sure the **[.envrc](https://github.com/LeChatErrant/API-template/blob/master/.envrc)** is loaded
 2. If no database is running, simply launch one locally with `npm run dev:db`
 3. Run `npm run dev`
 
