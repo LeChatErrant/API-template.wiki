@@ -26,7 +26,7 @@ The model is the unique **source of truth**, from which you define the **shape**
 
 
 
-**IMPORTANT** : Prisma is a generated ORM.
+:warning: Prisma is a generated ORM.
 
 Each time you modify the **[schema.prisma](https://github.com/LeChatErrant/API-template/blob/master/prisma/schema.prisma)**, you need to **regenerate** your ORM (to have up-to-date methods and types)
 
