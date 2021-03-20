@@ -8,6 +8,8 @@ We're using the **AirBnb** configuration extended for typescript. It will ensure
 
 Use `npm run lint` to check coding style and automatically fix errors 
 
+![Linter](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/linter.gif)
+
 ## Logging
 
 The application comes with a custom logger made with [winston](https://www.npmjs.com/package/winston).
