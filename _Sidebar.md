@@ -19,9 +19,9 @@
 ***
 
 [:wrench: Testing policy](Testing-policy)
- - [Integration tests](https://github.com/LeChatErrant/API-template/wiki/Testing-policy/Integration-tests)
- - [TDD](https://github.com/LeChatErrant/API-template/wiki/Testing-policy/TDD)
- - [Unit tests](https://github.com/LeChatErrant/API-template/wiki/Testing-policy/Unit-tests)
+ - [Integration tests](https://github.com/LeChatErrant/API-template/wiki/Testing-policy/#Integration-tests)
+ - [TDD](https://github.com/LeChatErrant/API-template/wiki/Testing-policy/#TDD)
+ - [Unit tests](https://github.com/LeChatErrant/API-template/wiki/Testing-policy/#Unit-tests)
 
 [:floppy_disk: Database](Database)
 - [ORM](https://github.com/LeChatErrant/API-template/wiki/Database#ORM)
