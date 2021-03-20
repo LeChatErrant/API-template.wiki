@@ -28,7 +28,7 @@
 
 [:robot: CI & bots](CI-&-bots)
 - [Continuous integration](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Continuous-integration)
-- [Build](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Build)
+- [Build docker image](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Build-docker-image)
 - [Releases](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Releases)
 - [Automated dependencies updates](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Automated-dependencies-update)
 - [Table of contents](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Table-of-contents)
