@@ -26,7 +26,7 @@ About
 
 Database
 - [[Schema]]
-- [[ORM]
+- [[ORM]]
 - [[Migrations]]
 - [[Studio]]
 
