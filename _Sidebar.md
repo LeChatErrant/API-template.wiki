@@ -41,4 +41,4 @@
 - [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
 - [Code documentation](https://github.com/LeChatErrant/API-template/wiki/About#Code-documentation)
 - [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
-- [The 'me' logic](https://github.com/LeChatErrant/API-template/wiki/About#The)
+- [The 'me' logic](https://github.com/LeChatErrant/API-template/wiki/About#The-me-logic)
