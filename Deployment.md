@@ -4,7 +4,9 @@ The API can be launched into
  - **development** mode, to hot reload while coding
  - **production** mode, with the whole containerized stack
 
-![Deployment example](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/deployment.gif)
+| ![Deployment example](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/deployment.gif) |
+|---|
+| Development mode | 
 
 ## Configuration
 
