@@ -2,7 +2,7 @@
 
 Some routes need the user to be **logged in**
 
-You can protect such routes with the *authMiddleware*
+You can protect such routes with the **[authMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/authMiddleware.ts)**
 
 ```javascript
 import authMiddleware from '../../middlewares/authMiddleware';
@@ -18,7 +18,7 @@ router.get(
 
 # Ownership
 
-The *ownershipMiddleware* scopes an API resource to a specific user
+The **[ownershipMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/ownershipMiddleware.ts)** scopes an API resource to a specific user
 
 It ensures **nobody** except the user owning the resource can access it, unless admin
 
