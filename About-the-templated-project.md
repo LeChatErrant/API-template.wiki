@@ -8,7 +8,7 @@
 >
 > Passionate by the design of backend software and distributed systems, I'm aiming to offer tools to help building the most complete architecture possible
 
-Don't hesitate to share your improvements or to give me feedback on Discord at LeChatErrant#6074 ! ;)
+Don't hesitate to share your improvements or to give me feedback on Discord at LeChatErrant#6074 ! :wink:
 
 ## What
 
