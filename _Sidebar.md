@@ -32,9 +32,9 @@ How to
 - [Studio](https://github.com/LeChatErrant/API-template/wiki/Database#Studio)
 
 [CI & bots](CI-&-bots)
-- [[Releases]]
-- [[Build]]
-- [[Automated dependencies updates]]
 - [[Continuous integration]]
+- [[Build]]
+- [[Releases]]
+- [[Automated dependencies updates]]
 - [[Table of contents]]
 
