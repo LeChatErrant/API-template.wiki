@@ -4,8 +4,6 @@ The API can be launched into
  - **development** mode, to hot reload while coding
  - **production** mode, with the whole containerized stack
 
-![Deployment example](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/deployment.gif)
-
 ## Configuration
 
 Application is configured through **environment variables**
@@ -27,6 +25,8 @@ To launch the project in **development** mode
 3. Run `npm run dev`
 
 The development mode will continuously watch your files to **reload** the API as you code, and will even **regenerate the ORM** on schema's changes!
+
+![Deployment example](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/deployment.gif)
 
 ## Production
 
