@@ -1,4 +1,8 @@
-# ORM
+# Database
+
+The database used is [postgreSQL](https://www.postgresql.org/). It's stable, maintained, and will fit most general usecases.
+
+## ORM
 
 An ORM (Object Relational Mapping) is used to **abstract** communication with the database, to convert the relational representation into data structures understood in code and to avoid several security issues
 
@@ -8,8 +12,10 @@ It guaranties **type-safety** directly from your database model, drastically inc
 
 It's simple : you code **faster**, and if you're doing something wrong, the typescript compiler will **scream** on you at build time
 
-# Schema
+![Prisma](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/orm.png)
 
-# Migrations
+## Schema
 
-# Studio
+## Migrations
+
+## Studio
