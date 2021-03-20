@@ -39,3 +39,9 @@ Run `docker-compose up --build` to launch **redis**, the **database** and the **
 Environment variables are forwarded in containers, so don't forget to change sensitive informations such as root credentials
 
 > Database is made persistent through a docker volume
+
+## Scaling
+
+If you are need to scale the API, have a look at [devops-template](https://github.com/LeChatErrant/devops-template) **(work still in progress)**
+
+It provides a full Kubernetes infrastructure for the API-template, along with monitoring, SSL, alerting, and a lot more
