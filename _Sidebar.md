@@ -30,7 +30,7 @@
 - [Continuous integration](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Continuous-integration)
 - [Build docker image](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Build-docker-image)
 - [Releases](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Releases)
-- [Automated dependencies updates](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Automated-dependencies-update)
+- [Automated dependencies updates](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Automated-dependencies-updates)
 - [Table of contents](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Table-of-contents)
 
 [:open_file_folder: About](About)
