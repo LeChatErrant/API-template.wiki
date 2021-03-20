@@ -35,8 +35,3 @@ CI & bots
 - [[Continuous integration]]
 - [[Table of contents]]
 
-Configuration
-- [[Environment]]
-- [[Typescript]]
-- [[Eslint]]
-- [[Jest]]
