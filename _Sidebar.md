@@ -23,8 +23,8 @@ How to
 - [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
 
 [[Database]]
-- [Schema](https://github.com/LeChatErrant/API-template/wiki/Database#Schema)
 - [ORM](https://github.com/LeChatErrant/API-template/wiki/Database#ORM)
+- [Schema](https://github.com/LeChatErrant/API-template/wiki/Database#Schema)
 - [Migrations](https://github.com/LeChatErrant/API-template/wiki/Database#Migrations)
 - [Studio](https://github.com/LeChatErrant/API-template/wiki/Database#Studio)
 
