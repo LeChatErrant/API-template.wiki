@@ -11,7 +11,7 @@ A pull request needs a **full green CI** and at least one other developer to **a
 
 ![Pipeline](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/pipeline.png)
 
-## Build
+## Build docker image
 
 With each merge on **master**, a **docker image** is built and pushed to **[ghcr.io - the github docker registry](https://github.com/features/packages)**
 
