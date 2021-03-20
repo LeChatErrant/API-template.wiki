@@ -24,7 +24,7 @@ How to
 
 [[Database]]
 - [Schema](https://github.com/LeChatErrant/API-template/wiki/Database#Schema)
-- [ORM(https://github.com/LeChatErrant/API-template/wiki/Database#ORM)
+- [ORM](https://github.com/LeChatErrant/API-template/wiki/Database#ORM)
 - [Migrations](https://github.com/LeChatErrant/API-template/wiki/Database#Migrations)
 - [Studio](https://github.com/LeChatErrant/API-template/wiki/Database#Studio)
 
