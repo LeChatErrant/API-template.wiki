@@ -5,3 +5,5 @@
 > I'm currently working at [Tresorio](https://tresorio.com/), a green cloud-computing startup, at the position of lead-developer of the cloud-rendering branch (distributed computing for 3D animation)
 >
 > Passionate by the design of backend software and distributed systems, I'm aiming to offer tools to help building the most complete architecture possible
+
+Home page coming soon, along with the CLI :wink: 
