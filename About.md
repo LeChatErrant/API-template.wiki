@@ -1,3 +1,16 @@
+# The 'me' logic
+
+All API routes are under the **[meMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/meMiddleware.ts)**
+
+It enables using **me** as *userId* in route parameters to refer to the user currently logged in
+
+```javascript
+router.get('users/:userId');
+
+// GET /users/me
+```
+
+
 # Linter
 
 Code styling is handled by **[eslint](https://eslint.org/)**
@@ -48,16 +61,4 @@ To avoid this problem, handlers need to be wrapped in **[express-async-handler](
 router.post('/signin', handler(async (req, res) => {
   /*  Errors can safely be thrown */
 }));
-```
-
-# The 'me' logic
-
-All API routes are under the **[meMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/meMiddleware.ts)**
-
-It enables using **me** as *userId* in route parameters to refer to the user currently logged in
-
-```javascript
-router.get('users/:userId');
-
-// GET /users/me
 ```
