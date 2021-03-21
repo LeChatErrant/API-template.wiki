@@ -36,8 +36,8 @@
 - [Table of contents](https://github.com/LeChatErrant/API-template/wiki/CI-&-bots#Table-of-contents)
 
 [:open_file_folder: About](About)
+- [The 'me' logic](https://github.com/LeChatErrant/API-template/wiki/About#The-me-logic)
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
 - [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
 - [Code documentation](https://github.com/LeChatErrant/API-template/wiki/About#Code-documentation)
 - [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
-- [The 'me' logic](https://github.com/LeChatErrant/API-template/wiki/About#The-me-logic)
