@@ -23,7 +23,7 @@ The CLI save your time by writing this code for you
  1. `npm run cli`
  2. Choose `generate new API resource`
  3. Enter the name of the resource to be created (**singular form**)
- 4. The CLI will infer the plural form. In case it is not correct, you can still write it by hand
+ 4. The CLI will infer the **plural form**. In case it is not correct, you can still write it by hand
  5. Relax and take a coffee
 
 **You now have a basic CRUD example**
