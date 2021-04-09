@@ -16,6 +16,8 @@ If you want to, you can install the cli globally with `npm install -g templated-
 
 Each time you need to add a new resource to your API, you need to write some **boilerplate code** (router, middlewares, controllers, tests, and more...)
 
+![CLI - Generate](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/cli-generate.gif)
+
 The CLI save your time by writing this code for you
 
  1. `npm run cli`
@@ -24,9 +26,20 @@ The CLI save your time by writing this code for you
  4. The CLI will infer the plural form. In case it is not correct, you can still write it by hand
  5. Relax and take a coffee
 
-### What is generated ?
+**You now have a basic CRUD example**
+
+The only thing left is to **add some data** in the database model and to **add custom logic** in controllers. Enjoy !
+
+### Details of what is generated
 
  - [x] Default model in `schema.prisma`
+ - [x] Relations with other existing models in `schema.prisma`
+ - [x] New directory in `src/components`
+ - [x] Default example routes with CRUD and protections (auth, validation...)
+ - [x] Default CRUD controllers
+ - [x] DTOs, ROs, assemblers
+ - [x] Integration tests skeleton
+ - [x] Resource linked in base router
 
+All the generated code is instantly **functional** without needing any modification
 
-![CLI - Generate](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/cli-generate.gif)
