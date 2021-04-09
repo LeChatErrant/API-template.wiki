@@ -41,6 +41,6 @@ The only thing left is to **add some data** in the database model and to **add c
  - [x] Default CRUD controllers
  - [x] DTOs, ROs, assemblers
  - [x] Integration tests skeleton
- - [x] Resource linked in base router
+ - [x] Resource linked in [`src/components/index.ts`](https://github.com/LeChatErrant/API-template/blob/master/src/components/index.ts)
  - [x] ORM re-generated
 
