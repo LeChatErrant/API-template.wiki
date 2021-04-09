@@ -1,6 +1,6 @@
 # CLI
 
-The template comes with a **[Command-Line Interface](https://github.com/LeChatErrant/templated-project-cli)** that helps you to **initialize**, **develop **and **maintain** your projects.
+The template comes with a **[Command-Line Interface](https://github.com/LeChatErrant/templated-project-cli)** that helps you to **initialize**, **develop** and **maintain** your projects.
 
 It essentially saves your time by writing **boilerplate code** for you
 
