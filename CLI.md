@@ -18,7 +18,7 @@ Each time you need to add a new resource to your API, you need to write some **b
 
 ![CLI - Generate](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/cli-generate.gif)
 
-The CLI save your time by writing this code for you
+The CLI saves your time by writing this code for you
 
  1. `npm run cli`
  2. Choose `generate new API resource`
