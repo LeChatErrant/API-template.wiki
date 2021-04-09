@@ -24,4 +24,4 @@ The CLI can save your time by writing this code for you
  4. The CLI will infer the plural form. In case it is not correct, you can still write it by hand
  5. Relax and take a coffee
 
-![CLI - Generate](.github/assets/cli-generate.gif)
+![CLI - Generate](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/cli-generate.gif)
