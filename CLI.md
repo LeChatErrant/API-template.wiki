@@ -16,7 +16,7 @@ If you want to, you can install the cli globally with `npm install -g templated-
 
 Each time you need to add a new resource to your API, you need to write some **boilerplate code** (router, middlewares, controllers, tests, and more...)
 
-The CLI can save your time by writing this code for you
+The CLI save your time by writing this code for you
 
  1. `npm run cli`
  2. Choose `generate new API resource`
