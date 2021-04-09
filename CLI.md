@@ -30,7 +30,7 @@ The CLI saves your time by writing this code for you
 
 The only thing left is to **add some data** in the database model and to **add custom logic** in controllers. Enjoy !
 
-> All the generated code is instantly **functional** without needing any modification
+> However, all the generated code is instantly **functional** without needing any modification
 
 ### Details of what is generated
 
@@ -42,4 +42,5 @@ The only thing left is to **add some data** in the database model and to **add c
  - [x] DTOs, ROs, assemblers
  - [x] Integration tests skeleton
  - [x] Resource linked in base router
+ - [x] ORM re-generated
 
