@@ -34,9 +34,9 @@ The only thing left is to **add some data** in the database model and to **add c
 
 ### Details of what is generated
 
- - [x] Default model in `schema.prisma`
- - [x] Relations with other existing models in `schema.prisma`
- - [x] New directory in `src/components`
+ - [x] Default model in [`schema.prisma`](https://github.com/LeChatErrant/API-template/blob/master/prisma/schema.prisma)
+ - [x] Relations with other existing models in [`schema.prisma`](https://github.com/LeChatErrant/API-template/blob/master/prisma/schema.prisma)
+ - [x] New directory in [`src/components`]((https://github.com/LeChatErrant/API-template/blob/master/src/components)
  - [x] Default example routes with CRUD and protections (auth, validation...)
  - [x] Default CRUD controllers
  - [x] DTOs, ROs, assemblers
