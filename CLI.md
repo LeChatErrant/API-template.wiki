@@ -12,7 +12,7 @@ The CLI is listed in the **dev-dependencies** of the template, so all you need t
 
 If you want to, you can install the cli globally with `npm install -g templated-project-cli` to be able to launch it with from anywhere
 
-## Generate new resource
+## Create new resource
 
 Each time you need to add a new resource to your API, you need to write some **boilerplate code** (router, middlewares, controllers, tests, and more...)
 
