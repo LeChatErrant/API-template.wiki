@@ -14,7 +14,7 @@ If you want to, you can install the cli globally with `npm install -g templated-
 
 ## Create new resource
 
-Each time you need to add a new resource to your API, you need to write some **boilerplate code** (router, middlewares, controllers, tests, and more...)
+Each time you want to add a new resource to your API, you need to write some **boilerplate code** (router, middlewares, controllers, tests, and more...)
 
 ![CLI - Generate](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/cli-generate.gif)
 
