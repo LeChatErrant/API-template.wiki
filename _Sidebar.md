@@ -8,7 +8,7 @@
 
 :question: How to 
 - [[Validate a request]]
-- [[Create new resource]]
+- [Create new resource](https://github.com/LeChatErrant/API-template/wiki/CLI/#Create-new-resource)
 - [[Migrate database]]
 - [[Reply with error status code]]
 - [[Write tests]]
