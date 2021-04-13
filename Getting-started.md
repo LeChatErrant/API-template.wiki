@@ -13,8 +13,9 @@ If, for any reason, you don't want to / you can't use direnv, simply `source .en
 To launch the project in **development** mode
 
 1. Make sure the **[.envrc](https://github.com/LeChatErrant/API-template/blob/master/.envrc)** is loaded
-2. If no database is running, simply launch one locally with `npm run dev:db`
-3. Run `npm run dev`
+2. Install dependencies with `npm install`
+3. If no database is running, simply launch one locally with `npm run dev:db`
+4. Run `npm run dev`
 
 The development mode will continuously watch your files to **reload** the API as you code, and will even **regenerate the ORM** on schema's changes!
 
