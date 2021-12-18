@@ -43,3 +43,20 @@ router.post(
 );
 
 ```
+
+# Roles
+
+Currently, there are two roles: USER and ADMIN
+
+If you want to make a route available to only ADMINs, use the **[adminMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/adminMiddleware.ts)** 
+
+```javascript
+import adminMiddleware from '../../middlewares/adminMiddleware';
+
+router.get(
+  '/users',
+  adminMiddleware,
+  handler(async (req, res) => { ... })
+);
+
+```
