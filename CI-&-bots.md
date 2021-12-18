@@ -13,9 +13,13 @@ A pull request needs a **full green CI** and at least one other developer to **a
 
 # Build docker image
 
-With each merge on **master**, a **docker image** is built and pushed to **[ghcr.io - the github docker registry](https://github.com/features/packages)**
+With each merge on **master**, a **docker image** is built, tagged with the SHA of the commit, and pushed to **[ghcr.io - the github docker registry](https://github.com/features/packages)**
 
-You can easily use it with `docker pull ghcr.io/lechaterrant/api-template:latest`
+You can easily use it with `docker pull ghcr.io/lechaterrant/api-template:SHA`
+
+When a release is published, a docker image is automatically created, tagged with the version number and the `latest` tag
+
+Pull it using `docker pull ghcr.io/lechaterrant/api-template:1.0.0` for example, or even `docker pull ghcr.io/lechaterrant/api-template:latest`
 
 ![Docker package](https://github.com/LeChatErrant/API-template/blob/master/.github/assets/build.png)
 
