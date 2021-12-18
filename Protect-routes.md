@@ -16,6 +16,23 @@ router.get(
 );
 ```
 
+# Roles
+
+Currently, there are two roles: USER and ADMIN
+
+If you want to make a route available to only ADMINs, use the **[adminMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/adminMiddleware.ts)** 
+
+```javascript
+import adminMiddleware from '../../middlewares/adminMiddleware';
+
+router.get(
+  '/users',
+  adminMiddleware,
+  handler(async (req, res) => { ... })
+);
+
+```
+
 # Ownership
 
 The **[ownershipMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/ownershipMiddleware.ts)** scopes an API resource to a specific user
@@ -40,23 +57,6 @@ router.post(
   handler(async (req, res) => {
     /* Only the user XXX can POST /users/XXX/resource */
   })
-);
-
-```
-
-# Roles
-
-Currently, there are two roles: USER and ADMIN
-
-If you want to make a route available to only ADMINs, use the **[adminMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/adminMiddleware.ts)** 
-
-```javascript
-import adminMiddleware from '../../middlewares/adminMiddleware';
-
-router.get(
-  '/users',
-  adminMiddleware,
-  handler(async (req, res) => { ... })
 );
 
 ```
