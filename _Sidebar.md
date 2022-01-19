@@ -38,6 +38,6 @@
 [:open_file_folder: About](About)
 - [The 'me' logic](https://github.com/LeChatErrant/API-template/wiki/About#The-me-logic)
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
-- [Logging](https://github.com/LeChatErrant/API-template/wiki/About#Logging)
+- [Logger](https://github.com/LeChatErrant/API-template/wiki/About#Logger)
 - [Code documentation](https://github.com/LeChatErrant/API-template/wiki/About#Code-documentation)
 - [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
