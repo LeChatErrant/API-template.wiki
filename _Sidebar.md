@@ -10,7 +10,7 @@
 - [[Validate a request]]
 - [Create new resource](https://github.com/LeChatErrant/API-template/wiki/CLI/#Create-new-resource)
 - [[Migrate database]]
-- [[Reply with error status code]]
+- [[Handle errors]]
 - [[Write tests]]
 - [[Add environment variables]]
 - [[Protect routes]]
