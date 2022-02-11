@@ -40,4 +40,3 @@
 - [Linter](https://github.com/LeChatErrant/API-template/wiki/About#Linter)
 - [Logger](https://github.com/LeChatErrant/API-template/wiki/About#Logger)
 - [Code documentation](https://github.com/LeChatErrant/API-template/wiki/About#Code-documentation)
-- [Handlers](https://github.com/LeChatErrant/API-template/wiki/About#Handlers)
