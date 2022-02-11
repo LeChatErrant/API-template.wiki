@@ -7,10 +7,11 @@ It means you can safely throw anywhere in your controllers
 ```typescript
 import createError from 'http-errors'
 import httpStatus from 'http-status-codes';
+import { ApiError } from './appErrors';
 
 export async function createPost(payload) {
   if (...) {
-    throw createError(httpStatus.UNAUTHORIZED, 'What\'s the point in coding now ?');
+    throw new ApiError(httpStatus.UNAUTHORIZED, 'What\'s the point in coding now ?');
   }
 }
 ```
