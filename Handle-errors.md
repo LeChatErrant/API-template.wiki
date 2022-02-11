@@ -7,6 +7,7 @@ It extends the base nodeJS `Error` class, and add an HTTP status code to it
 You can **extend** this class to implement your own custom errors
 
 ```typescript
+// Custom ApiError, modifying its behavior
 class FileNotFoundError extends ApiError {
   constructor(path: str) {
     super(StatusCodes.NOT_FOUND, `File ${path} not found`);
