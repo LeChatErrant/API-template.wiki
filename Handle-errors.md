@@ -17,7 +17,7 @@ class FileNotFoundError extends ApiError {
 throw new FileNotFoundError('./test'); // Will reply with a 404
 ```
 
-# Reply with error status code
+## Reply with error status code
 
 Every errors are catched thanks to the central **[errorMiddleware](https://github.com/LeChatErrant/API-template/blob/master/src/middlewares/errorMiddleware.ts)**
 
